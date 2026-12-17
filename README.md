@@ -77,6 +77,6 @@ Passionné de trekking, de course à pied, de musculation et de nutrition, j'acc
 
 **Une idée, un projet ou une opportunité ?**
 
-[Me contacter](mailto:gabingenais@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-genais/) · [Portfolio](https://gabingenais.fr)
+[Me contacter](mailto:gabingenais@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabingenais/) · [Portfolio](https://gabingenais.fr)
 
 </div>

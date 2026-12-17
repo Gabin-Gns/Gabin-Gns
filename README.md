@@ -1,7 +1,10 @@
 <div align="center">
 
-# Gabin Genais
-### Développeur web · BTS SIO SLAM
+<img src="./banniere.png" alt="Gabin Genais — Développeur web" width="100%">
+
+<br><br>
+
+<strong>Étudiant en BTS SIO · Option SLAM</strong>
 
 Les Herbiers & Cholet, France
 

@@ -9,7 +9,7 @@
 Les Herbiers & Cholet, France
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-3538EF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gabingenais.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabin-genais/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabingenais/)
 [![Contact](https://img.shields.io/badge/Contact-171923?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabingenais@gmail.com)
 
 </div>
